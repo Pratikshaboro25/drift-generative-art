@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Drift · interactive generative art</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  html,body{margin:0;height:100%;background:#080A16;overflow:hidden;font-family:"DM Sans",system-ui,sans-serif}
+  canvas{display:block}
+  .hud{position:fixed;left:16px;bottom:16px;color:#E8E2F7;background:#080A16cc;border:1px solid #ffffff22;border-radius:14px;padding:12px 14px;font-size:13px;line-height:1.7;transition:opacity .8s;max-width:calc(100vw - 32px)}
+  .hud b{font-size:15px}.hud kbd{background:#ffffff1f;border-radius:5px;padding:1px 6px;font-family:inherit}
+  .hud.hide{opacity:0;pointer-events:none}
+  .name{position:fixed;right:16px;top:14px;color:#E8E2F7;font-size:13px;opacity:.75}
+</style>
+</head>
+<body>
+<div class="hud" id="hud">
+  <b>Drift</b> · <span id="pal">Aurora</span><br>
+  Move your mouse to pull the particles. Hold the mouse to push them away.<br>
+  <kbd>Click</kbd> or <kbd>1</kbd>–<kbd>4</kbd> palette · <kbd>Space</kbd> pause · <kbd>C</kbd> clear · <kbd>S</kbd> save PNG · <kbd>H</kbd> hide help
+</div>
+<div class="name">Drift · Pratiksha Boro</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.9.4/p5.min.js"></script>
+<script src="sketch.js"></script>
+</body>
+</html>
